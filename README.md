@@ -17,8 +17,6 @@
   - **Behavioral Economics**
   - **Microeconomic Theory**
   - **Machine Learning**
-  - **Embodied AI / VLA / World Models**
-  - **Mathematical and Computational Methods in Economics**
 
   ---
 
@@ -47,3 +45,4 @@
 
   - GitHub: [@FeliksMa](https://github.com/FeliksMa)
   - Email: 2500017708@stu.pku.edu.cn
+  - Homepage：[https://feliksma.github.io/OwlzzzBlog/]
