@@ -1,7 +1,9 @@
-- # Hi, I'm FeliksMa 👋
+- # Hi, I'm Owlzzz 👋
 
-  > Economics @ PKU | Behavioral Economics | AI | Interdisciplinary Explorer
-
+  > Yuanpei College,PKU
+  > Economics | AI | Music (classical and electronic) 
+  > 32th CBO Ag,33th CBO Au Medal
+ 
   ## 🎓 Education
 
   - **Peking University (PKU)**
@@ -20,24 +22,11 @@
 
   ---
 
-  ## 🚀 Projects
-
-  Here are some projects and repositories I'm currently working on:
-
-  ### TO BE COMPLETED
-
-  ---
-
   ## 🌱 A Bit More About Me
 
-  Outside of Economics and AI, I'm interested in:
-
-  - Philosophy
-  - Physics
-  - Sociology
-  - Psychology
+  - More interest in Philosophy and Sociology
   - Music, especially EDM and Classical Music
-  - Japanese language, literature, film,anime and culture
+  - Japanese language, literature, film, anime and culture
 
   ---
 
@@ -45,4 +34,4 @@
 
   - GitHub: [@FeliksMa](https://github.com/FeliksMa)
   - Email: 2500017708@stu.pku.edu.cn
-  - Homepage：[https://feliksma.github.io/OwlzzzBlog/]
+  - Blog：[https://feliksma.github.io/OwlzzzBlog/]
