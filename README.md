@@ -1,7 +1,7 @@
 - # Hi, I'm Owlzzz 👋
 
   > Yuanpei College,PKU
-  > Economics | AI | Music (classical and electronic) 
+  > Economics | AI | Music 
   > 32th CBO Ag,33th CBO Au Medal
  
   ## 🎓 Education
@@ -24,7 +24,7 @@
 
   ## 🌱 A Bit More About Me
 
-  - More interest in Philosophy and Sociology
+  - Philosophy and Sociology
   - Music, especially EDM and Classical Music
   - Japanese language, literature, film, anime and culture
 
@@ -34,4 +34,4 @@
 
   - GitHub: [@FeliksMa](https://github.com/FeliksMa)
   - Email: 2500017708@stu.pku.edu.cn
-  - Blog：[https://feliksma.github.io/OwlzzzBlog/]
+  - Blog：[Owlzzz's Blog](https://feliksma.github.io/OwlzzzBlog/)
