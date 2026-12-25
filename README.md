@@ -1,7 +1,7 @@
 - # Hi, I'm Owlzzz 👋
 
   > Yuanpei College,PKU
-  > Economics | AI | Music 
+  > Economics | AI | Music\
   > 32th CBO Ag,33th CBO Au Medal
  
   ## 🎓 Education
